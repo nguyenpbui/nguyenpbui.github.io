@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Loading...</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+  <!-- ── NAV ───────────────────────────────────────────────── -->
+  <nav>
+    <a href="#hero" class="nav-logo" id="nav-logo"></a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#cv">CV</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ── HERO ──────────────────────────────────────────────── -->
+  <section id="hero">
+    <div class="hero-content">
+      <div class="hero-eyebrow" id="hero-eyebrow"></div>
+      <h1 id="hero-title"></h1>
+      <p class="hero-tagline" id="hero-tagline"></p>
+      <div class="hero-actions">
+        <a href="#research" class="btn btn-primary">View Research</a>
+        <a href="#" class="btn btn-outline" id="hero-cv-btn">Download CV</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <div class="profile-photo" id="profile-photo">👤</div>
+      <div class="hero-card-meta">
+        <h3 id="card-name"></h3>
+        <p id="card-affil"></p>
+        <div class="card-tags" id="card-tags"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── ABOUT ─────────────────────────────────────────────── -->
+  <section id="about">
+    <div class="about-layout">
+      <div class="about-body reveal">
+        <div class="sec-header">
+          <div class="sec-eyebrow">About Me</div>
+          <h2 class="sec-title">Researcher &amp; <em>Scientist</em></h2>
+        </div>
+        <div id="about-text"></div>
+        <a href="#contact" class="btn btn-primary" style="margin-top:1.2rem;">Get in Touch</a>
+      </div>
+      <div class="stats-grid reveal reveal-delay-1" id="stats-grid"></div>
+    </div>
+  </section>
+
+  <!-- ── RESEARCH & PUBLICATIONS ───────────────────────────── -->
+  <section id="research">
+    <div class="sec-header reveal">
+      <div class="sec-eyebrow">Research &amp; Publications</div>
+      <h2 class="sec-title">Selected <em>Works</em></h2>
+    </div>
+
+    <h3 class="sec-sub-heading reveal">Journal &amp; Conference Papers</h3>
+    <div class="pub-list reveal" id="pub-list"></div>
+
+    <h3 class="sec-sub-heading reveal">Preprints</h3>
+    <div class="pub-list reveal" id="preprint-list"></div>
+  </section>
+
+  <!-- ── PROJECTS ──────────────────────────────────────────── -->
+  <section id="projects">
+    <div class="sec-header reveal">
+      <div class="sec-eyebrow">Projects</div>
+      <h2 class="sec-title">Research &amp; <em>Industry Work</em></h2>
+    </div>
+    <div class="projects-grid" id="projects-grid"></div>
+  </section>
+
+  <!-- ── CV ────────────────────────────────────────────────── -->
+  <section id="cv">
+    <div class="sec-header reveal">
+      <div class="sec-eyebrow">Curriculum Vitae</div>
+      <h2 class="sec-title">Experience &amp; <em>Education</em></h2>
+    </div>
+    <div class="cv-layout">
+
+      <!-- Left column -->
+      <div>
+        <div class="cv-block reveal">
+          <div class="cv-block-title">Education</div>
+          <div id="cv-education"></div>
+        </div>
+        <div class="cv-block reveal">
+          <div class="cv-block-title">Research &amp; Work Experience</div>
+          <div id="cv-experience"></div>
+        </div>
+      </div>
+
+      <!-- Right column -->
+      <div>
+        <div class="cv-block reveal">
+          <div class="cv-block-title">Awards &amp; Honors</div>
+          <div id="cv-awards"></div>
+        </div>
+        <div class="cv-block reveal">
+          <div class="cv-block-title">Patents</div>
+          <div id="cv-patents"></div>
+        </div>
+        <div class="cv-block reveal">
+          <div class="cv-block-title">Professional Activities</div>
+          <div id="cv-activities"></div>
+        </div>
+        <div class="cv-block reveal">
+          <div class="cv-block-title">Skills &amp; Tools</div>
+          <div class="skills-wrap" id="cv-skills"></div>
+        </div>
+        <div class="cv-block reveal" style="margin-top:1.5rem;">
+          <div class="cv-block-title">Languages</div>
+          <div class="skills-wrap" id="cv-languages"></div>
+        </div>
+        <div class="cv-block reveal" style="margin-top:1.5rem;">
+          <div class="cv-block-title">Full CV</div>
+          <a href="#" class="btn btn-primary" id="cv-download">Download PDF</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── CONTACT ───────────────────────────────────────────── -->
+  <section id="contact">
+    <div class="contact-layout">
+      <div class="contact-body reveal">
+        <div class="sec-header">
+          <div class="sec-eyebrow">Contact</div>
+          <h2 class="sec-title">Let's <em>Connect</em></h2>
+        </div>
+        <p id="contact-intro"></p>
+        <div class="contact-links" id="contact-links"></div>
+      </div>
+      <div class="contact-form reveal reveal-delay-1">
+        <div class="form-row">
+          <div class="form-field"><label>First Name</label><input type="text" placeholder="Jane"/></div>
+          <div class="form-field"><label>Last Name</label><input type="text" placeholder="Smith"/></div>
+        </div>
+        <div class="form-field"><label>Email</label><input type="email" placeholder="jane@university.edu"/></div>
+        <div class="form-field"><label>Subject</label><input type="text" placeholder="Research Collaboration"/></div>
+        <div class="form-field"><label>Message</label><textarea rows="5" placeholder="Write your message here..."></textarea></div>
+        <button class="btn btn-white">Send Message</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ────────────────────────────────────────────── -->
+  <footer>
+    <p id="footer-name"></p>
+    <p>Built with HTML &amp; CSS · <a href="#hero">Back to top ↑</a></p>
+  </footer>
+
+
+  <!-- ── LIGHTBOX ─────────────────────────────────────────── -->
+  <div class="lightbox-overlay" id="lightbox" onclick="closeLightbox()">
+    <div class="lightbox-img-wrap" onclick="event.stopPropagation()">
+      <button class="lightbox-close" onclick="closeLightbox()">✕</button>
+      <img id="lightbox-img" src="" alt=""/>
+      <p class="lightbox-caption" id="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <!-- Scripts: data first, then render, then interactions -->
+  <script src="data/data.js"></script>
+  <script src="js/render.js"></script>
+  <script src="js/main.js"></script>
+
+</body>
+</html>
