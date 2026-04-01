@@ -53,6 +53,13 @@ const SITE_DATA = {
      doi: optional DOI link
   ─────────────────────────────────────────────────────────── */
   publications: [
+   {year: "2026",
+      image: "images/sista.PNG",
+      title: "Representation Learning with Semantic-aware Instance and Sparse Token Alignments",
+      authors: "<strong>Phuoc-Nguyen Bui*</strong>, Toan Duc Nguyen*, Duc-Tai Le, Junghyun Bum, Hyunseung Choo",
+    venue: "28th International Conference on Pattern Recognition (ICPR) 2026",
+          type: "conference",
+    },
     {
       year: "2025",
       image: "images/resformer.PNG",
@@ -141,11 +148,6 @@ const SITE_DATA = {
       image: "images/ace.PNG",
       title: "Adaptive Cache Enhancement for Test-Time Adaptation of Vision-Language Models",
       authors: "Khanh-Binh Nguyen*, <strong>Phuoc-Nguyen Bui*</strong>, Hyunseung Choo, Duc Thanh Nguyen",
-    },
-    {
-      image: "images/sista.PNG",
-      title: "Representation Learning with Semantic-aware Instance and Sparse Token Alignments",
-      authors: "<strong>Phuoc-Nguyen Bui*</strong>, Toan Duc Nguyen*, Duc-Tai Le, Junghyun Bum, Hyunseung Choo",
     },
     {
       image: "images/cgmd.PNG",
